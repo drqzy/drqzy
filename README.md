@@ -9,7 +9,7 @@ I work on **robot perception, 3D mapping, and multi-sensor fusion**. At [GeoRobo
 ## Open datasets
 
 - **[SUD-ROAD](https://github.com/drqzy/SUD-Road)** — 57 million LiDAR points across seven classes for road inspection and semantic segmentation. [Dataset](https://doi.org/10.5281/zenodo.23528547) · [Paper (2026)](https://doi.org/10.1016/j.compeleceng.2026.110993)
-- **[iDFD](https://zenodo.org/records/8182981)** — Images annotated for depth and defocus. [Paper (2023)](https://doi.org/10.1007/978-3-031-31435-3_5)
+- **[iDFD](https://github.com/saqibnaziir/iDFD)** — Images annotated for depth and defocus. [Paper (2023)](https://doi.org/10.1007/978-3-031-31435-3_5) · [Author copy on Zenodo](https://zenodo.org/records/8182981)
 
 ## Background
 
